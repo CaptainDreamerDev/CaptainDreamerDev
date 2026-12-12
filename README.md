@@ -8,7 +8,6 @@ I enjoy exploring technology through practical projects, with a focus on softwar
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [SwiftDL](https://github.com/CaptainDreamerDev/SwiftDL) | Software project | In development |
 | Browser extension experiments | JavaScript, browser automation, user interfaces | Prototypes |
 
 ## Currently learning

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 188" width="880" height="188">
+<title>Captain Dreamer • Software and networks</title>
+<style>text{font-family:Arial,sans-serif;fill:#fffbea}.small{font:16px monospace;letter-spacing:3px;fill:#e5e57c} @media(prefers-reduced-motion:no-preference){.signal{stroke-dasharray:10 300;animation:run 5s linear infinite}@keyframes run{to{stroke-dashoffset:-310}}}</style>
+<rect width="880" height="188" rx="18" fill="#102e26"/>
+<text x="40" y="46" class="small">SRI LANKA  /  IT UNDERGRADUATE</text>
+<text x="37" y="111" font-size="56" font-weight="700">Captain Dreamer</text>
+<text x="41" y="150" font-size="20">Software development  ·  Networks  ·  Defensive security</text>
+<g fill="none" stroke-width="3" stroke="#497667"><path id="route" d="M575 101h61l50-50h110l42 42"/><path d="M636 101l44 44h85l42-42h73M724 0v51M733 145v43"/><use href="#route" class="signal" stroke="#e5e57c"/></g>
+<g fill="#e5e57c"><circle cx="575" cy="101" r="6"/><circle cx="636" cy="101" r="6"/><circle cx="724" cy="51" r="6"/><circle cx="838" cy="93" r="6"/><circle cx="733" cy="145" r="6"/></g></svg>

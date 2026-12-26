@@ -8,14 +8,14 @@ I’m an IT undergraduate in Sri Lanka. I build small tools for everyday problem
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| **LinkTrim** | Remove tracking tags from pasted links. | JavaScript |
-| **StudyClock** | Keep a study timer running across popup closures. | JavaScript |
-| **SeatLedger** | Prevent double bookings on a 34-seat bus. | Java 17+ |
-| **TripSplit** | Split group costs and reconcile repeat payments. | Java 17+ |
-| **SubnetLab** | Practise IPv4 subnetting and route selection offline. | Python 3.12 |
-| **ManifestWatch** | Check local files against a SHA-256 baseline. | Python 3.12 |
+| [LinkTrim](https://github.com/CaptainDreamerDev/CaptainDreamerDev/tree/main/projects/LinkTrim) | Remove tracking tags from pasted links. | JavaScript |
+| [StudyClock](https://github.com/CaptainDreamerDev/CaptainDreamerDev/tree/main/projects/StudyClock) | Keep a study timer running across popup closures. | JavaScript |
+| [SeatLedger](https://github.com/CaptainDreamerDev/CaptainDreamerDev/tree/main/projects/SeatLedger) | Prevent double bookings on a 34-seat bus. | Java 17+ |
+| [TripSplit](https://github.com/CaptainDreamerDev/CaptainDreamerDev/tree/main/projects/TripSplit) | Split group costs and reconcile repeat payments. | Java 17+ |
+| [SubnetLab](https://github.com/CaptainDreamerDev/CaptainDreamerDev/tree/main/projects/SubnetLab) | Practise IPv4 subnetting and route selection offline. | Python 3.12 |
+| [ManifestWatch](https://github.com/CaptainDreamerDev/CaptainDreamerDev/tree/main/projects/ManifestWatch) | Check local files against a SHA-256 baseline. | Python 3.12 |
 
-These are learning projects in development. For a working example of local browser tools, see the [File Inspector source](https://github.com/CaptainDreamerDev/captaindreamerdev.github.io/blob/main/index.html).
+Each folder includes source code and a short exercise. For a working example of local browser tools, see the [File Inspector source](https://github.com/CaptainDreamerDev/captaindreamerdev.github.io/blob/main/index.html).
 
 ## GitHub activity
 

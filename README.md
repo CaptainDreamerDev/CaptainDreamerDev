@@ -1,26 +1,26 @@
-# Captain Dreamer
+![Captain Dreamer — Software development, networks and defensive security](./header.svg)
 
-**IT Undergraduate · Aspiring Software Developer**
+I’m an IT undergraduate in Sri Lanka. I build small tools for everyday problems, from managing bus bookings to checking which files changed after a backup.
 
-I enjoy exploring technology through practical projects, with a focus on software development, automation, cybersecurity and networking. This profile documents my learning journey, experiments and ongoing work.
+![Java](https://img.shields.io/badge/Java-153E33?style=flat-square&logo=openjdk&logoColor=E5E57C) ![JavaScript](https://img.shields.io/badge/JavaScript-153E33?style=flat-square&logo=javascript&logoColor=E5E57C) ![Python](https://img.shields.io/badge/Python-153E33?style=flat-square&logo=python&logoColor=E5E57C) ![HTML5](https://img.shields.io/badge/HTML5-153E33?style=flat-square&logo=html5&logoColor=E5E57C) ![CSS](https://img.shields.io/badge/CSS-153E33?style=flat-square&logo=css&logoColor=E5E57C) ![Git](https://img.shields.io/badge/Git-153E33?style=flat-square&logo=git&logoColor=E5E57C) ![IPv4](https://img.shields.io/badge/IPv4-153E33?style=flat-square&logo=ipv4&logoColor=E5E57C)
 
-## Projects
+## Project notebook
 
-| Project | Focus | Status |
+| Project | What it does | Built with |
 | --- | --- | --- |
-| Browser extension experiments | JavaScript, browser automation, user interfaces | Prototypes |
+| **LinkTrim** | Remove tracking tags from pasted links. | JavaScript |
+| **StudyClock** | Keep a study timer running across popup closures. | JavaScript |
+| **SeatLedger** | Prevent double bookings on a 34-seat bus. | Java 17+ |
+| **TripSplit** | Split group costs and reconcile repeat payments. | Java 17+ |
+| **SubnetLab** | Practise IPv4 subnetting and route selection offline. | Python 3.12 |
+| **ManifestWatch** | Check local files against a SHA-256 baseline. | Python 3.12 |
 
-## Currently learning
+These are learning projects in development. For a working example of local browser tools, see the [File Inspector source](https://github.com/CaptainDreamerDev/captaindreamerdev.github.io/blob/main/index.html).
 
-- Software development and problem-solving
-- JavaScript and web technologies
-- Cybersecurity and computer networking
-- Git, documentation and testing
+## GitHub activity
 
-## Connect
+![Followers](https://img.shields.io/github/followers/CaptainDreamerDev?style=flat-square&color=153E33)
+![Stars](https://img.shields.io/github/stars/CaptainDreamerDev?style=flat-square&color=153E33)
+![Latest portfolio commit](https://img.shields.io/github/last-commit/CaptainDreamerDev/captaindreamerdev.github.io?style=flat-square&color=153E33)
 
-- [GitHub](https://github.com/CaptainDreamerDev)
-- [Portfolio](https://captaindreamerdev.github.io/) (launch pending)
-
----
-*Building practical tools. Learning through real projects.*
+[Public repositories](https://github.com/CaptainDreamerDev?tab=repositories) · [Portfolio source](https://github.com/CaptainDreamerDev/captaindreamerdev.github.io)

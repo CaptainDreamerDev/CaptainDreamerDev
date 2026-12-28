@@ -19,6 +19,13 @@ I’m an IT undergraduate in Sri Lanka. I build small tools for everyday problem
 
 Each repository includes source code and a short exercise. For a working example of local browser tools, see the [File Inspector source](https://github.com/CaptainDreamerDev/captaindreamerdev.github.io/blob/main/index.html).
 
+## Side projects
+
+[**One-Armed Robber Trainer**](https://captaindreamerdev.github.io/?v=1d8476a#trainer) · Lua, UE4SS, Windows  
+An unofficial single-player prototype with a control panel and keyboard shortcuts. Try the interactive Auto Bag simulation in the browser.
+
+[Explore the project archive](https://captaindreamerdev.github.io/?v=1d8476a#lab) for notes on local save editors, a CCTV event dashboard, Telegram MediaBot, browser extensions, download queues and Windows utilities.
+
 ## GitHub activity
 
 ![Followers](https://img.shields.io/github/followers/CaptainDreamerDev?style=flat-square&color=153E33)

@@ -1,9 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 188" width="880" height="188">
-<title>Captain Dreamer • Software and networks</title>
-<style>text{font-family:Arial,sans-serif;fill:#fffbea}.small{font:16px monospace;letter-spacing:3px;fill:#e5e57c} @media(prefers-reduced-motion:no-preference){.signal{stroke-dasharray:10 300;animation:run 5s linear infinite}@keyframes run{to{stroke-dashoffset:-310}}}</style>
-<rect width="880" height="188" rx="18" fill="#102e26"/>
-<text x="40" y="46" class="small">SRI LANKA  /  IT UNDERGRADUATE</text>
-<text x="37" y="111" font-size="56" font-weight="700">Captain Dreamer</text>
-<text x="41" y="150" font-size="20">Software development  ·  Networks  ·  Defensive security</text>
-<g fill="none" stroke-width="3" stroke="#497667"><path id="route" d="M575 101h61l50-50h110l42 42"/><path d="M636 101l44 44h85l42-42h73M724 0v51M733 145v43"/><use href="#route" class="signal" stroke="#e5e57c"/></g>
-<g fill="#e5e57c"><circle cx="575" cy="101" r="6"/><circle cx="636" cy="101" r="6"/><circle cx="724" cy="51" r="6"/><circle cx="838" cy="93" r="6"/><circle cx="733" cy="145" r="6"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 244" width="960" height="244" role="img" aria-labelledby="title">
+<title id="title">Captain Dreamer — Developer in Sri Lanka</title>
+<style>@media(prefers-reduced-motion:no-preference){.oVapor{animation:lift 3s ease-in-out infinite alternate}@keyframes lift{to{transform:translateY(-5px);opacity:.32}}}</style>
+<rect width="960" height="244" rx="18" fill="#103629"/>
+<circle cx="776" cy="122" r="109" fill="#f9e9bf"/>
+<path d="M48 58h48" stroke="#ff852f" stroke-width="6"/>
+<text x="113" y="64" fill="#ffd89e" font-family="monospace" font-size="18" letter-spacing="3">SRI LANKA</text>
+<text x="44" y="146" font-family="Arial, sans-serif" font-size="68" letter-spacing="-3.3" font-weight="700" fill="#fffbee">Captain Dreamer</text>
+<text x="48" y="196" font-family="Arial,sans-serif" font-size="24" fill="#dee8d7">Browser tools  ·  Networking  ·  Security</text>
+<svg x="624" y="2" width="298" height="238" viewBox="490 60 470 410" aria-hidden="true" class="octopus" fill="#ff721f" stroke="#133922" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="tangerine" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#ff9c30"/><stop offset=".53" stop-color="#ff771d"/><stop offset="1" stop-color="#f85a14"/></linearGradient>
+<pattern id="speckle" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".82" fill="#873313" stroke="none"/></pattern>
+<g id="sucker" stroke="#ffce83" fill="#ff8e37" stroke-width="5"><circle r="7"/></g>
+</defs>
+<g id="brewMove"><g id="brewSize"><ellipse cx="737" cy="427" rx="188" ry="18" fill="#86351e" opacity=".23" stroke="none"/>
+<g class="oWave">
+<path d="M769 315Q828 347 850 304C883 250 954 318 925 371Q910 400 880 388L816 372Z" fill="url(#tangerine)"/>
+<path d="M816 349Q854 358 872 323Q893 302 906 343Q916 374 886 381" stroke="#f05216" stroke-width="15" fill="none"/>
+<use href="#sucker" x="887" y="319"/><use href="#sucker" x="903" y="336"/><use href="#sucker" x="905" y="360"/><use href="#sucker" x="890" y="378"/>
+</g>
+<path d="M775 320C814 360 855 331 885 360C932 403 879 464 829 434C806 419 843 399 853 408Q878 403 854 392Q830 387 796 416Z" fill="url(#tangerine)"/>
+<use href="#sucker" x="836" y="388"/><use href="#sucker" x="858" y="385"/><use href="#sucker" x="875" y="402"/>
+<g class="oLift">
+<path d="M696 321C646 303 595 339 565 295C546 268 593 248 564 234C526 216 491 288 536 327Q585 374 681 366" fill="url(#tangerine)"/>
+<use href="#sucker" x="542" y="271"/><use href="#sucker" x="545" y="295"/><use href="#sucker" x="559" y="315"/><use href="#sucker" x="579" y="326"/>
+<g transform="rotate(8 581 222)">
+<g stroke="#836143" stroke-width="5" fill="none"><path class="oVapor" d="M561 171C539 145 610 143 572 106Q564 99 573 85"/><path class="oVapor v2" d="M590 166C575 147 623 135 599 116"/></g>
+<path fill="#ffe7b9" fill-rule="evenodd" d="M608 196C661 188 656 251 609 239ZM614 208V227C637 228 639 203 614 208Z"/>
+<path d="M541 189Q545 179 614 185V239Q611 260 576 258T541 239Z" fill="#fff1cd"/>
+<path d="M547 190Q578 185 607 190" stroke="#82411b" stroke-width="5"/>
+<path d="M566 211L556 220L566 227M590 211L600 218L590 227M581 206L574 232" fill="none" stroke-width="4.5"/>
+</g></g>
+<path d="M651 331Q679 317 684 281L801 279Q800 324 827 327L810 371Q785 424 706 404L647 378" fill="#ff701b" stroke="none"/>
+<path d="M684 288Q688 314 658 324M805 288Q797 319 833 326" fill="none"/>
+<g class="oHead">
+<path id="oDome" d="M696 300H680V294H670V285H662V274H657V257H653V226H657V209H662V195H668V181H677V168H687V157H697V149H709V140H724V133H742V128H764V124H795V127H813V131H829V138H842V145H852V153H862V165H870V178H876V194H881V217H883V239H879V253H873V267H865V277H854V286H840V295H821V301H803" fill="url(#tangerine)"/>
+<use href="#oDome" stroke="none" fill="url(#speckle)" opacity=".31"/>
+<path d="M680 187h7v-11h8v-10h10v-8h13v-7h11m11-5h16" fill="none" stroke="#ffc169" stroke-width="7" stroke-linecap="square"/>
+<path d="M841 211h13v15h-13zm-13 21h9v11h-9zm22-38h7v8h-7z" fill="#d84a16" stroke="none"/>
+<g class="oEyes" stroke-width="10" fill="none"><path d="M682 248C684 228 710 230 711 249M763 255C768 233 793 240 792 260"/></g>
+<g stroke="none" fill="#ffad83"><ellipse cx="684" cy="268" rx="14" ry="9"/><ellipse cx="789" cy="281" rx="14" ry="9"/></g>
+<path fill="#123622" d="M723 264Q735 271 749 267Q744 287 733 285Q723 283 723 264Z" stroke-width="4"/>
+<path fill="#ff9070" d="M730 282Q733 272 742 279Q737 287 730 282" stroke="none"/>
+</g>
+<g class="oTap"><path d="M708 326Q700 391 642 344Q623 321 614 349Q587 367 588 332C588 289 626 271 655 302Q672 317 687 306" fill="url(#tangerine)"/></g>
+<path d="M751 331Q741 379 701 393C678 415 691 443 717 430Q751 417 771 391" fill="#f15b19"/>
+<path d="M673 422L763 397L827 427L709 459H666Z" fill="#173925"/>
+<path d="M688 419L757 404L813 425L706 449Z" fill="#749065" stroke-width="3"/>
+<g class="oType">
+<path d="M751 339Q748 372 732 375C699 379 692 428 717 430C739 432 732 391 763 409C780 417 771 448 805 441C837 435 827 385 796 357" fill="url(#tangerine)"/>
+<path d="M712 419Q734 379 770 407M773 403Q746 357 714 387" stroke-width="4" fill="none"/>
+<use href="#sucker" x="721" y="417"/><use href="#sucker" x="737" y="403"/><use href="#sucker" x="759" y="401"/><use href="#sucker" x="780" y="416"/><use href="#sucker" x="794" y="431"/><use href="#sucker" x="812" y="427"/>
+</g>
+<path d="M520 341Q517 326 532 327L670 332Q681 332 684 344L711 457L566 451Q549 450 547 439Z" fill="#123423"/>
+<path d="M529 335L670 340Q675 340 676 348L701 448" stroke="#ffedc7" opacity=".8" fill="none" stroke-width="3"/>
+<path d="M529 335L670 340L697 447L557 442Z" fill="url(#speckle)" opacity=".4" stroke="none"/>
+<path d="M594 381L582 392L598 401M628 381L643 391L632 401M614 376L607 406" stroke="#fff1d0" stroke-width="6" fill="none"/>
+</g></g></svg></svg>
